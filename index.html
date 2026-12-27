@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>My Daily Tasks</h1>
+      <p class="subtitle">Plan, prioritize, and track your static daily checklist</p>
+    </header>
+
+    <main class="app-main">
+      <!-- Task Creation Form -->
+      <section class="task-form-section" aria-label="Add new task">
+        <form class="todo-form">
+          <div class="form-field">
+            <label for="task-title">Task Title</label>
+            <input
+              id="task-title"
+              name="taskTitle"
+              type="text"
+              placeholder="e.g., Review MERN lecture notes"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="due-date">Due Date</label>
+            <input id="due-date" name="dueDate" type="date" value="2027-01-02" />
+          </div>
+
+          <div class="form-field">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Add Task</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Filters & Task List -->
+      <section class="task-list-section" aria-label="Task list">
+        <div class="toolbar">
+          <div class="filter-group" role="group" aria-label="Filter tasks">
+            <button type="button" class="filter-btn is-active">All</button>
+            <button type="button" class="filter-btn">Active</button>
+            <button type="button" class="filter-btn">Completed</button>
+          </div>
+          <span class="task-count">5 tasks (1 completed)</span>
+        </div>
+
+        <ul class="todo-list">
+          <li class="todo-item">
+            <label class="todo-main">
+              <input type="checkbox" />
+              <span class="todo-title">Submit Hands-on Exercise No. 1 screenshots</span>
+            </label>
+            <div class="todo-meta">
+              <span class="badge priority-high">High</span>
+              <time class="due-date" datetime="2027-01-02">Jan 02, 2027</time>
+            </div>
+            <div class="todo-actions">
+              <button type="button" class="btn btn-secondary">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="todo-item">
+            <label class="todo-main">
+              <input type="checkbox" />
+              <span class="todo-title">Push todo-application to public GitHub repo</span>
+            </label>
+            <div class="todo-meta">
+              <span class="badge priority-high">High</span>
+              <time class="due-date" datetime="2027-01-01">Jan 01, 2027</time>
+            </div>
+            <div class="todo-actions">
+              <button type="button" class="btn btn-secondary">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="todo-item is-completed">
+            <label class="todo-main">
+              <input type="checkbox" checked />
+              <span class="todo-title">Set up VS Code and project folder structure</span>
+            </label>
+            <div class="todo-meta">
+              <span class="badge priority-low">Low</span>
+              <time class="due-date" datetime="2026-12-27">Dec 27, 2026</time>
+            </div>
+            <div class="todo-actions">
+              <button type="button" class="btn btn-secondary">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="todo-item">
+            <label class="todo-main">
+              <input type="checkbox" />
+              <span class="todo-title">Practice CSS Grid and media query breakpoints</span>
+            </label>
+            <div class="todo-meta">
+              <span class="badge priority-medium">Medium</span>
+              <time class="due-date" datetime="2026-12-29">Dec 29, 2026</time>
+            </div>
+            <div class="todo-actions">
+              <button type="button" class="btn btn-secondary">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="todo-item">
+            <label class="todo-main">
+              <input type="checkbox" />
+              <span class="todo-title">Draft README.md documentation</span>
+            </label>
+            <div class="todo-meta">
+              <span class="badge priority-low">Low</span>
+              <time class="due-date" datetime="2026-12-31">Dec 31, 2026</time>
+            </div>
+            <div class="todo-actions">
+              <button type="button" class="btn btn-secondary">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>My Daily Tasks &middot; DigiSkills 3.0 MERN Hands-on Exercise 1 (Static UI)</p>
+    </footer>
+  </div>
+</body>
+</html>
