@@ -280,3 +280,23 @@ body {
     justify-content: space-between;
   }
 }
+
+/* Responsive: tablet layout */
+@media (min-width: 641px) and (max-width: 900px) {
+  .todo-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-field:first-child,
+  .form-actions {
+    grid-column: 1 / -1;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .todo-item {
+    flex-wrap: wrap;
+  }
+}
