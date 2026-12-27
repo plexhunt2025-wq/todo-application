@@ -4,4 +4,4 @@ Static Todo Application UI built for **DigiSkills 3.0 Batch-05 (Full Stack Devel
 
 ## Structure
 - `index.html`: Semantic HTML layout with form, filters, and 5 sample tasks.
-- `css/styles.css`: Priority badges, completed line-through styling, and responsive media queries.
+- `css/style.css`: Priority badges, completed line-through styling, and responsive media queries.
